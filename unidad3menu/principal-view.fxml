@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #EDCBFA;" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.moni.unidad3menu.PrincipalController">
+   <children>
+      <Button layoutX="39.0" layoutY="122.0" mnemonicParsing="false" onAction="#OnTiposOPtimizacion" prefHeight="25.0" prefWidth="152.0" text="TIPOS OPTIMIZACIONES">
+         <font>
+            <Font name="Franklin Gothic Demi Cond" size="14.0" />
+         </font>
+      </Button>
+      
+      <Button layoutX="283.0" layoutY="122.0" mnemonicParsing="false" onAction="#OnHerramAFD" text="HERRAMIENTAS ANALISIS DE FLUJO DE DATOS">
+         <font>
+            <Font name="Franklin Gothic Demi Cond" size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="39.0" layoutY="188.0" mnemonicParsing="false" onAction="#ONLocales" prefHeight="25.0" prefWidth="146.0" text="LOCALES">
+         <font>
+            <Font name="Franklin Gothic Demi Cond" size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="39.0" layoutY="304.0" mnemonicParsing="false" onAction="#ONMirilla" prefHeight="25.0" prefWidth="146.0" text="DE MIRILLA ">
+         <font>
+            <Font name="Franklin Gothic Demi Cond" size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="282.0" layoutY="188.0" mnemonicParsing="false" onAction="#OnCostoEj" prefHeight="25.0" prefWidth="268.0" text="COSTO DE EJECUCION">
+         <font>
+            <Font name="Franklin Gothic Demi Cond" size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="284.0" layoutY="254.0" mnemonicParsing="false" onAction="#Onciclos" prefHeight="25.0" prefWidth="268.0" text="CICLOS">
+         <font>
+            <Font name="Franklin Gothic Demi Cond" size="14.0" />
+         </font>
+      </Button>
+      <Button layoutX="282.0" layoutY="304.0" mnemonicParsing="false" onAction="#OnCriteriosMC" prefHeight="25.0" prefWidth="268.0" text="CRITERIOS PARA MEJORAR CODIGO">
+         <font>
+            <Font name="Franklin Gothic Demi Cond" size="14.0" />
+         </font>
+      </Button>
+      <Label layoutX="112.0" layoutY="26.0" style="-fx-background-color: #F79CDF;" text="MENU OPTIMIZACION ">
+         <font>
+            <Font name="Calisto MT" size="36.0" />
+         </font>
+      </Label>
+      <Button layoutX="39.0" layoutY="242.0" mnemonicParsing="false" onAction="#onGlobales" prefHeight="26.0" prefWidth="146.0" text="GLOBALES">
+         <font>
+            <Font name="Franklin Gothic Demi Cond" size="14.0" />
+         </font>
+      </Button>
+   </children>
+</Pane>
